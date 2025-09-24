@@ -1,0 +1,13 @@
+
+SAFECOM had put out a guide to help understand the process of a risk assessment. In this guide it provides several other helpful sources as well as example organizations, which will be helpful for research. It also states how CISA provides cyber tools such as the Cyber Security Evaluation Tool for free. The guide also contains a 6 step guide to performing a risk assessment, a framework for identifying threats. The CISA Public Safety Cyber Resiliency Assessment Tools Factsheet they have available contains an overview of 22 different cybersecurity evaluations for organizations to use to understand the scope, requirements, and cost of each so they can pick the most applicable one for them. This is beneficial because it gives the risk assessment options for a good initial scope, and directions for performing the risk assessment. 
+ 
+NIST also provides an in depth guide of risk assessments, including standards for risk assessments. It is made so any company is able to follow it, including smaller or medium sized companies. NIST also has a threat database called NIST 800-171r3, which can be useful during a risk assessment. This is beneficial because the framework will provide an end goal for the company after the risk assessment is complete.
+
+CIS provides another framework for risk assessments aimed to be very specific and easy to follow for small and medium sized companies. They have different sets of controls for different sizes of companies, making it useful for accompany that can not afford all the best security measures. CIS also gives different levels of priority to different threats, meaning that even within a set of controls a company can know what they should put money into first to avoid the biggest impacts.
+
+Despite the great information on how to perform risk assessments, threat databases, and cybersecurity frameworks, many companies often still get external groups to perform risk assessments for them. Businesses often do not know much about cybersecurity, meaning they have to have an outsider to help setup and check on their security systems. This is even more true for smaller companies, which have less resources they can dedicate to cybersecurity. This is why it is useful to learn how to perform a risk assessment, in order to be able to help companies identify gaps in their security and protect their systems.
+
+References
+https://www.cisa.gov/risk-assessments
+https://csrc.nist.gov/pubs/sp/800/30/r1/final
+https://www.cisecurity.org/controls/v8

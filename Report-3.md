@@ -1,0 +1,3 @@
+For this week I found more information on how to perform a risk assessment, including reading through the NIST Special Publication 800-30 Revision 1, Guide for Conducting Risk Assessments as well as reviewing information on my previous class on risk assessments from last semester. 
+I am still waiting on a response from Lakysha Patnode for the potential for real companies. 
+As I did not do it this week, next week I will likely be working on a backup plan for if no real companies are willing to work with me or give me information. 

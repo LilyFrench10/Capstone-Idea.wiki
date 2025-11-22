@@ -1,5 +1,10 @@
-This week I worked on various things related to the business that I will perform the risk assessment / vulnerability report on. One potentially major thing was contacting Lakysha Patnode in order to potentially get in contact with some real companies, and either help the Leahy center for a risk assessment or get old information from a company that they had given for a previous risk assessment. 
+Step 2: Finding threats
 
-I also looked into what I need to look into for the company, such as their mitigating controls and inventory of systems, and what information I should be looking for from them.
 
-Until I get information back on these potential companies I will also be trying to find alternatives such as how to set up a fake business with information. 
+This step of the assessment will be taking the vulnerable or vital systems from step one of the risk assessment and finding threats that would impede their ability to work. This specific assessment will be getting the threats from the NIST threat guide within their risk assessment guide. 
+
+Using this guide and the systems from step one, it will be decided which potential threats should be given the most priority in preventing attacks based on the capability needed from an adversary, the motivation an adversary would have to attack the system, and the information the adversary could gain during reconnaissance. 
+
+Since this is most likely a small or medium sized company that will be assessed, information system level and mission critical threats will be prioritized over organizational level threats, as instructed by the NIST guide. 
+
+This process will be a part of the cycle of finding threats, identifying their impacts, and deciding the controls to put in place for them that will take place multiple times during the assessment. The reason this process should be done multiple times is to reevaluate which threats are the most important to prevent after the previous most important ones have been given controls to stop. 

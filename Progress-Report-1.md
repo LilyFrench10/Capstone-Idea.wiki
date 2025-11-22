@@ -1,16 +1,13 @@
-This week I found sources that show what kinds of security measures most small and medium companies do and do not have. This will help me determine what measures to have the fake business start with. 
+Step 1: Identify and Document Network Asset Vulnerabilities
 
+This step of the risk assessment process will consist of taking inventory of all the essential systems of the business, and assessing why they may be vulnerable or be targeted by attackers. 
 
-https://www.totalassure.com/blog/Cost-of-Cybersecurity-for-Small-Businesses-in-2025 
+- The first part of this step is to find all the devices that connect to the internet, when doing a real risk assessment this can be done with vulnerability scanners or by using nmap. 
 
-https://qualysec.com/small-business-cyber-attack-statistics/ 
+- After finding these systems, and the systems connected to them, find and document which of them are essential for the business to run. This will be used later for prioritizing solutions to potential threats.
 
-https://kallesgroup.com/6-tips-to-resolve-common-smb-security-challenges/
- 
-https://www.crowdstrike.com/en-us/resources/reports/state-of-smb-cybersecurity-survey/ 
+- Once all of the devices are found and documented, a scanner can be used to see potential vulnerabilities in the network. The vulnerability assessment tool this assessment will be using is the free Cyber Security Evaluation Tool provided by CISA. 
 
-https://securitybuzz.com/cybersecurity-news/cybersecurity-awareness-soars-but-smbs-still-falling-behind-on-ai-defenses/ 
+- It is also important to manually look for logical vulnerabilities when possible, such as problems with access controls or sensitive data being stored incorrectly. 
 
-https://cyberreadinessinstitute.org/new-study-underscores-slow-adoption-of-multifactor-authentication-by-global-smbs/
-
-https://cyberreadinessinstitute.org/wp-content/uploads/CRI-Second-Annual-MFA-Survey-Report-2023.pdf
+Some of this information may depend on the kind of company being assessed, which for this assessment includes if it is a real company with real devices that can be checked or a fictional one with estimated potential vulnerabilities of an average company. 	

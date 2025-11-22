@@ -1,6 +1,6 @@
 Step 3: Identifying Impact
 
-The purpose of this is to compare the potential impacts of the threats found in the previous step in order to both prioritize the controls for them and to explain why they need to be prevented. NISt separates impact into 3 tiers, Organizational level, Mission/business level, and Information system level.
+The purpose of this is to compare the potential impacts of the threats found in the previous step in order to both prioritize the controls for them and to explain why they need to be prevented. NIST separates impact into 3 tiers, Organizational level, Mission/business level, and Information system level.
 
 Organizational 
 - harms mission critical functions
@@ -32,7 +32,7 @@ Moderate
 - 21-79
 - Degradation of business function, but not entirely lost
 - Damage to assets
-- Finanncial loss
+- Financial loss
 - Small harm to individuals
 Low
 - 5-20

@@ -1,15 +1,12 @@
-Draft of Methods
-An in depth risk assessment of a small fictional business, based on the most common security systems for businesses of that size. 
+My capstone will be performing a risk assessment for a medium sized company. This company will hopefully be a real local company if possible, and if not it will be a fictional company with similar assets to the average medium business. This risk assessment will be based on the SAFECOM risk assessment guide, which categorizes it into 6 steps, however since some steps are similar, such as various threat identifying steps, the research will be combined into 4. 
 
-Threat Databases
-NIST 800-171r3
-CIS threat information
-SAFECOM
+The four steps of the risk assessment are to 
+- identify asset vulnerabilities
+- find potential threats relating to these vulnerabilities
+- identify the impacts these threats would cause
+- decide what solutions are needed most 
 
-Security Controls List
-CIS top 18
-NIST guidelines
+This semester will consist of researching in detail how to perform each of these steps, so when it is time the risk assessment will be completed efficiently and successfully. 
 
-The techniques on how to perform a risk assessment will be taken from SAFECOM. 
+At the end of the assessment and providing solutions the company should be as close to within the CIS framework as possible with the given budget. 
 
-At the end of the risk assessment, the company should be as close to passing the CIS framework for a smaller company as it can be within its budget. All security controls added will be specific and simple to implement.  
